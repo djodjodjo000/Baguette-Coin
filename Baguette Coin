@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baguette Coin - La Crypto Française qui Rit Jaune (et Rouge Blanc Bleu)</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(90deg, #002395, #ffffff, #ed2939); /* Bleu, Blanc, Rouge */
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+        .logo {
+            font-size: 3em;
+            margin: 0;
+        }
+        .tagline {
+            font-size: 1.2em;
+            font-style: italic;
+        }
+        nav {
+            background: #ed2939;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        #hero {
+            text-align: center;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="%23ed2939"/></svg>') no-repeat center/cover; /* Placeholder pour baguette */
+            color: white;
+            padding: 80px 20px;
+        }
+        .price-box {
+            background: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin: 20px auto;
+            max-width: 300px;
+            text-align: center;
+        }
+        .meme-generator {
+            text-align: center;
+        }
+        #meme-output {
+            margin-top: 20px;
+            font-size: 1.5em;
+            color: #ed2939;
+            font-weight: bold;
+        }
+        footer {
+            background: #002395;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        @media (max-width: 768px) {
+            .logo { font-size: 2em; }
+            section { padding: 20px 10px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="logo">🥖 BAGUETTE COIN ($BAG)</h1>
+        <p class="tagline">La crypto qui croustille : Humour français + Fierté nationale = Moonshot à la mode escargot !</p>
+    </header>
+
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#a-propos">À Propos</a>
+        <a href="#memes">Memes</a>
+        <a href="#fierté">Fierté Française</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="accueil">
+        <div id="hero">
+            <h2>Bienvenue dans l'univers de Baguette Coin !</h2>
+            <p>Investissez dans la baguette magique : Une crypto qui transforme le pain quotidien en or numérique. Parce que rien n'est plus français que de rire de nos galères tout en chantant la Marseillaise.</p>
+            <div class="price-box">
+                <h3>Prix Actuel</h3>
+                <p id="price">0.00042 € (En hausse de 69% – comme un bon vin !)</p>
+                <button onclick="updatePrice()">Rafraîchir (ou prier Saint-Honoré)</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="a-propos">
+        <h2>Qu'est-ce que Baguette Coin ?</h2>
+        <p>Baguette Coin est la première crypto-monnaie dédiée à l'humour absurde et à la gloire de la France. Inspirée par la baguette (patrimoine UNESCO, quand même !), elle promeut des memes hilarants sur les clichés français : les grèves, le fromage qui pue, et les footballeurs qui râlent. Total supply : 1 milliard de $BAG (un pour chaque mètre de baguette mangé par an).</p>
+        <ul>
+            <li><strong>Humour :</strong> Des blagues qui font "croquer" de rire.</li>
+            <li><strong>Fierté :</strong> Soutien aux boulangeries locales et à l'export de notre culture (baguettes sur Mars ? Pourquoi pas !).</li>
+            <li><strong>Tokenomics :</strong> 50% burné pour l'environnement (moins de CO2 que un croissant), 30% pour la communauté, 20% pour des partenariats avec des fromageries.</li>
+        </ul>
+    </section>
+
+    <section id="memes">
+        <h2>Zone Memes : Rions Jaune (et Tricolore)</h2>
+        <p>Générez votre meme baguette personnalisé ! Cliquez pour une dose d'humour français.</p>
+        <div class="meme-generator">
+            <button onclick="generateMeme()">Générer un Meme</button>
+            <div id="meme-output">Exemple : "Quand ton wallet est vide mais t'as encore du camembert."</div>
+        </div>
+        <p>Partagez sur X (Twitter) avec #BaguetteCoin et #ViveLaFranceHilarante !</p>
+    </section>
+
+    <section id="fierté">
+        <h2>Fierté Française : Aux Armes, Citoyens... du Crypto !</h2>
+        <p>Baguette Coin célèbre ce qui nous rend uniques : L'art de vivre, la gastronomie, et l'esprit rebelle. Rejoignez la communauté pour des événements comme "La Baguette Party" à Paris ou des airdrops pour les fans de Tour de France.</p>
+        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='200'><rect width='300' height='200' fill='%23ffffff'/><text x='150' y='100' text-anchor='middle' fill='%23002395' font-size='20'>Baguette Magique</text></svg>" alt="Baguette stylisée" style="display: block; margin: 20px auto; border-radius: 10px;">
+        <p><em>"La baguette n'est pas qu'un pain, c'est un mode de vie. Et maintenant, une crypto !" – Un boulanger anonyme.</em></p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact & Communauté</h2>
+        <p>Rejoignez-nous sur Telegram, Discord ou X : @BaguetteCoinFR</p>
+        <p>Email : contact@baguettecoin.fr (fictif pour l'instant)</p>
+        <form style="max-width: 400px; margin: 0 auto;">
+            <input type="email" placeholder="Votre email" style="width: 100%; padding: 10px; margin: 10px 0; border-radius: 5px; border: 1px solid #ccc;">
+            <textarea placeholder="Votre message (ex: 'Envoyez-moi des baguettes !')" style="width: 100%; padding: 10px; margin: 10px 0; border-radius: 5px; border: 1px solid #ccc;"></textarea>
+            <button type="submit" style="background: #ed2939; color: white; padding: 10px 20px; border: none; border-radius: 5px;">Envoyer</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Baguette Coin. Tous droits réservés. 🇫🇷 Vive la République... et les memes !</p>
+    </footer>
+
+    <script>
+        function updatePrice() {
+            const prices = [0.00042, 0.00069, 0.00033, 0.00123]; // Prix fictifs volatiles
+            const randomPrice = prices[Math.floor(Math.random() * prices.length)];
+            document.getElementById('price').innerText = randomPrice.toFixed(5) + ' € (Volatilité française : imprévisible !)';
+        }
+
+        function generateMeme() {
+            const memes = [
+                "Quand ton investissement en $BAG moon mais t'es en grève : 'Allons baguettes !'",
+                "Baguette Coin vs Dogecoin : Le nôtre a du gluten, le leur aboie.",
+                "Fière d'être française : J'ai $BAG dans mon wallet et du vin dans mon verre.",
+                "Meme du jour : Une baguette qui vole plus haut que l'Eiffel Tower.",
+                "Liberté (financière), Égalité (de tokens), Fraternité (de holders)."
+            ];
+            const randomMeme = memes[Math.floor(Math.random() * memes.length)];
+            document.getElementById('meme-output').innerText = randomMeme;
+        }
+
+        // Smooth scroll pour la nav
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
